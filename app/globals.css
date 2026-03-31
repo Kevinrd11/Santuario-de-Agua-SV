@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-earth antialiased;
+}
+
+.section-texture {
+  background-image: radial-gradient(circle at 1px 1px, rgba(90, 71, 54, 0.09) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.title-serif {
+  @apply font-serif tracking-wide;
+}
+
+.soft-overlay {
+  background: linear-gradient(180deg, rgba(30, 25, 20, 0.7) 0%, rgba(30, 25, 20, 0.5) 55%, rgba(30, 25, 20, 0.8) 100%);
+}
