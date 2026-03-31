@@ -6,21 +6,21 @@ const experiences = [
     description:
       'Recorre senderos, montañas y rincones naturales en experiencias guiadas memorables.',
     image:
-      'https://images.unsplash.com/photo-1464822759844-d150ad6d7f45?auto=format&fit=crop&w=900&q=80'
+      'https://lh3.googleusercontent.com/gps-cs-s/AHVAwervHsHXv1Ai2RiPwnEZ2QnskH78o6fHZ32vhiTSXlv9x7Nyi0eYm4rhr4-NWKy0SLxvZz1tD_Cm3TIcs6mq-7RFAr7UFPKEpoJqjWpazkgS0RqnyXO50R3gP34nITv40yD2eocFAQ=s1360-w1360-h1020-rw'
   },
   {
     title: 'Fogatas Nocturnas',
     description:
       'Conecta con la noche, la calidez del fuego y momentos compartidos bajo las estrellas.',
     image:
-      'https://images.unsplash.com/photo-1505852679233-d9fd70aff56d?auto=format&fit=crop&w=900&q=80'
+      'https://campingdonquijote.com/wp-content/uploads/2024/03/b092d265faea2f4003bfe282a98b73b8.gif'
   },
   {
     title: 'Ceremonias & Cacao',
     description:
       'Experiencias íntimas de conexión, introspección y presencia en un entorno sagrado.',
     image:
-      'https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=900&q=80'
+      'https://img.chilango.com/cdn-cgi/image/quality=75,format=auto,onerror=redirect/cdn-cgi/image/width=1200,height=675,quality=75,format=auto,onerror=redirect/2023/03/ceremonia-de-cacao.jpg'
   },
   {
     title: 'Espiritualidad & Bienestar',

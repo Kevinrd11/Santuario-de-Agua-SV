@@ -7,14 +7,14 @@ const complementaryProducts = [
     description:
       'Preparaciones y elementos pensados para acompañar rituales de conexión y presencia.',
     image:
-      'https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80',
+      'https://i0.wp.com/foodandpleasure.com/wp-content/uploads/2024/05/ceremonia-cacao-ceremonias-de-cacao-en-la-cdmx-foto-shutterstock.jpg?fit=1500%2C1001&ssl=1',
     cta: 'Ver productos'
   },
   {
     title: 'Esencias Naturales',
     description: 'Aromas, aceites y mezclas botánicas inspiradas en la energía del bosque.',
     image:
-      'https://images.unsplash.com/photo-1608571423539-e951a3f2eab6?auto=format&fit=crop&w=900&q=80',
+      'https://static.wixstatic.com/media/74567b_6a3a5152852749c1a43dbaf8ff1bb9a1~mv2.jpg/v1/fill/w_640,h_480,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/74567b_6a3a5152852749c1a43dbaf8ff1bb9a1~mv2.jpg',
     cta: 'Ver más'
   },
   {
@@ -34,7 +34,7 @@ export function HostSection() {
           <article className="overflow-hidden rounded-3xl border border-earth/10 bg-[#fffaf0] shadow-premium xl:col-span-1">
             <div className="relative h-72">
               <Image
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
+                src="https://instagram.fsjo8-1.fna.fbcdn.net/v/t51.82787-19/649711373_18090671792151647_3180661165325909143_n.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fsjo8-1.fna.fbcdn.net&_nc_cat=111&_nc_oc=Q6cZ2gGjAf1Wy5TqpqvWUsmuYH6KXsz6GN65KO37Jw7MrIZ9RVty97MByTprcHi1ncN2tY-j0vpOBIzq6He9PWHUOxYA&_nc_ohc=3lxIZY9JlnEQ7kNvwFozR6D&_nc_gid=aK9n7GjqpDrI93uVdrwQwg&edm=APoiHPcBAAAA&ccb=7-5&oh=00_AfzZikwGHvFtqcT9NZIc_vyk-qwn12mNvGy5TlFhguv-WA&oe=69D2024F&_nc_sid=22de04"
                 alt="Oliver Noyola, guía y fundador"
                 fill
                 className="object-cover"

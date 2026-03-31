@@ -4,7 +4,7 @@ export function HeroSection() {
   return (
     <section id="inicio" className="relative min-h-screen overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1800&q=80"
+        src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepGfKTS6UNDnCtFIhJ2hiJLG9vAfbULhoVfqKDOSy82KK-c-rSUW8QEoFJ3BkNjEngt-pH4MBJ0wLpgk41ebjhND59xuVODuaQ50m97EzIoj0UMkuaJQLqzmu5g_DM8bABnfTEA=s1360-w1360-h1020-rw"
         alt="Persona meditando frente a montañas verdes"
         fill
         priority

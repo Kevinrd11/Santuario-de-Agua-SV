@@ -20,7 +20,7 @@ export function DomeSection() {
         </div>
         <div className="relative h-[460px] overflow-hidden rounded-[2rem] shadow-premium">
           <Image
-            src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1400&q=80"
+            src="https://lh3.googleusercontent.com/p/AF1QipPDZJJVMd8Zacxq-4H48z5bwkmUDQdvTy0Jz6mR=s1360-w1360-h1020-rw"
             alt="Domo geodésico de lujo en medio del bosque"
             fill
             className="object-cover"
